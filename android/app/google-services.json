@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "714067836000",
+    "project_id": "push-notification-flutte-ba71b",
+    "storage_bucket": "push-notification-flutte-ba71b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:714067836000:android:7ec7d322a9b711bc491705",
+        "android_client_info": {
+          "package_name": "com.example.weather_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBS4Mkr_IdSOJCWZhnYR8m2VwQm4U-AQeE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
